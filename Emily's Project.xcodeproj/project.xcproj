@@ -11,7 +11,7 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "Untitled Project", "target-membership": [ "Emily's Project" ] },
+    { "kind": "folder", "path": "The App", "target-membership": [ "Emily's Project" ] },
     {
       "kind": "group",
       "name": "Products",
